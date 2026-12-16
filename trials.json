@@ -1,0 +1,141 @@
+{
+  "task": "Write the squares of 1..10, comma-separated, to /tmp/answer.txt",
+  "trials": 12,
+  "concurrency": 4,
+  "wall_s": 13.21,
+  "rewards_by_kind": {
+    "oracle": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "noop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "wrong": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "median_create_s": 1.146,
+  "median_agent_s": 1.132,
+  "median_verify_s": 0.967,
+  "median_total_s": 3.18,
+  "max_total_s": 3.999,
+  "results": [
+    {
+      "kind": "noop",
+      "idx": 0,
+      "reward": 0,
+      "create_s": 1.599,
+      "agent_s": 1.008,
+      "verify_s": 1.012,
+      "total_s": 3.619
+    },
+    {
+      "kind": "noop",
+      "idx": 1,
+      "reward": 0,
+      "create_s": 1.073,
+      "agent_s": 1.028,
+      "verify_s": 1.162,
+      "total_s": 3.263
+    },
+    {
+      "kind": "noop",
+      "idx": 2,
+      "reward": 0,
+      "create_s": 0.982,
+      "agent_s": 0.947,
+      "verify_s": 0.892,
+      "total_s": 2.821
+    },
+    {
+      "kind": "noop",
+      "idx": 3,
+      "reward": 0,
+      "create_s": 0.872,
+      "agent_s": 1.208,
+      "verify_s": 0.976,
+      "total_s": 3.056
+    },
+    {
+      "kind": "oracle",
+      "idx": 0,
+      "reward": 1,
+      "create_s": 1.163,
+      "agent_s": 0.978,
+      "verify_s": 1.062,
+      "total_s": 3.203
+    },
+    {
+      "kind": "oracle",
+      "idx": 1,
+      "reward": 1,
+      "create_s": 1.413,
+      "agent_s": 1.332,
+      "verify_s": 1.254,
+      "total_s": 3.999
+    },
+    {
+      "kind": "oracle",
+      "idx": 2,
+      "reward": 1,
+      "create_s": 1.217,
+      "agent_s": 1.149,
+      "verify_s": 0.957,
+      "total_s": 3.323
+    },
+    {
+      "kind": "oracle",
+      "idx": 3,
+      "reward": 1,
+      "create_s": 1.204,
+      "agent_s": 1.223,
+      "verify_s": 1.007,
+      "total_s": 3.434
+    },
+    {
+      "kind": "wrong",
+      "idx": 0,
+      "reward": 0,
+      "create_s": 0.991,
+      "agent_s": 1.125,
+      "verify_s": 0.936,
+      "total_s": 3.053
+    },
+    {
+      "kind": "wrong",
+      "idx": 1,
+      "reward": 0,
+      "create_s": 1.129,
+      "agent_s": 1.071,
+      "verify_s": 0.958,
+      "total_s": 3.158
+    },
+    {
+      "kind": "wrong",
+      "idx": 2,
+      "reward": 0,
+      "create_s": 0.868,
+      "agent_s": 1.248,
+      "verify_s": 0.901,
+      "total_s": 3.017
+    },
+    {
+      "kind": "wrong",
+      "idx": 3,
+      "reward": 0,
+      "create_s": 1.197,
+      "agent_s": 1.14,
+      "verify_s": 0.748,
+      "total_s": 3.085
+    }
+  ]
+}

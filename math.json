@@ -1,0 +1,18 @@
+{
+  "implied_blended_usd_per_million_tokens": 0.6666666666666666,
+  "annualized_tokens": 3.12e+16,
+  "annualized_spend_usd": 20800000000.0,
+  "seed_as_share_of_one_week_spend": 0.15,
+  "seed_in_days_of_claimed_spend": 1.05,
+  "hub_fee_at_0.1%_capture_usd_per_year": 1664000.0,
+  "hub_fee_at_1.0%_capture_usd_per_year": 16640000.0,
+  "hub_fee_at_5.0%_capture_usd_per_year": 83200000.0,
+  "hub_fee_at_10.0%_capture_usd_per_year": 166400000.0,
+  "sandbox_1core_4gib_usd_per_hour": 0.261756,
+  "sandbox_1core_4gib_usd_per_minute": 0.0043625999999999995,
+  "developer_50usd_credits_core_hours_1core_4gib": 191.0175888995859,
+  "team_10000_concurrent_trials_1h_sandbox_usd": 2617.56,
+  "trial_10min_sandbox_usd": 0.043626,
+  "trial_200k_tokens_at_blended_usd": 0.13333333333333333,
+  "trial_200k_tokens_hub_fee_usd": 0.010666666666666666
+}
